@@ -11,16 +11,12 @@
         padding-bottom: 21px;
     }
     .header-container {
-        margin-left: 0px;
-        margin-top: 0px;
+        padding-left: 0px;
+        gap: 0px;
     }
     .header-logo {
         max-width: 150px;
-        margin-right: 370px;
-    }
-    .header-logo-img {
-        margin-top: 7px;
-        margin-left: 185px;
+        margin-right: auto;
     }
     .header-search {
         padding-top: 7px;
@@ -53,7 +49,7 @@
     .header-nav .header-link {
         font-size: 18px;
     }
-    .heder-menu-line {
+    .header-menu-line {
         width: 30px;
         transition: transform 0.3s ease-in-out, top 0.3s ease-in-out, left 0.3s ease-in-out;
     }
@@ -61,10 +57,10 @@
         visibility: visible;
         transform: none;
     }
-    .header-menu--active .heder-menu-line:nth-child(2) {
+    .header-menu--active .header-menu-line:nth-child(2) {
         opacity: 0;
     }
-    .header-menu--active .heder-menu-line:nth-child(1) {
+    .header-menu--active .header-menu-line:nth-child(1) {
         left: 25%;
         top: 50%;
         transform: rotate(45deg);
@@ -72,7 +68,7 @@
         transition: transform 0.3s ease-in-out, top 0.3s ease-in-out, left 0.3s ease-in-out;
         color: #333;
     }
-    .header-menu--active .heder-menu-line:nth-child(3) {
+    .header-menu--active .header-menu-line:nth-child(3) {
         left: 25%;
         top: 50%;
         transform: rotate(-45deg);
@@ -83,30 +79,13 @@
     .stop-scroll {
         overflow: hidden;
     }
-    .header-search-text--active {
-        visibility: visible;
-        width: 221px;
-        transition: width 0.3s ease-in-out;
-        margin-right: 80px;
-    }
-    .header-search-img--active {
-        top: 12px;
-        padding-left: 266px;
-        margin-right: 22px;
-        margin-left: -327px;
-    }
-    .headr-search-btn--active {
-        visibility: visible;
-        overflow: visible;
-        z-index: 100;
-    }
     .hero {
         margin-left: 0px;
         margin-top: 41px;
         margin-bottom: 0px;
     }
     .hero-content {
-        height: 474px;
+        min-height: 474px;
     }
     .hero-title {
         margin-bottom: 16px;
@@ -142,7 +121,6 @@
     }
     .about-content {
         max-width: 924px;
-        height: 256px;
         padding-bottom: 10px;
     }
     .about-left {
@@ -151,7 +129,7 @@
         margin-right: 0;
         margin-bottom: 33px;
         width: 100%;
-        height: 640px;
+        min-height: 640px;
         border-radius: 32px;
     }
     .about-us-center {
@@ -173,14 +151,9 @@
         padding: 17px 36px;
         font-weight: 700;
     }
-    .adout-button {
-        margin-left: 197px;
-    }
     .img-2 {
         background-position-x: 76px;
         background-position-y: 64px;
-        width: 557px;
-        height: 167px;
         margin-top: 0px;
     }
     .about-item-small:not(:last-child) {
@@ -189,8 +162,6 @@
     .img-3 {
         background-position-x: 76px;
         background-position-y: 64px;
-        width: 557px;
-        height: 167px;
         margin-top: 0px;
     }
     .about-h3 {
@@ -218,8 +189,7 @@
         margin-right: 85px;
     }
     .how-contect {
-        width: 437px;
-        height: 576px;
+        max-width: 437px;
         padding: 0;
         margin-bottom: 22px;
     }
@@ -254,10 +224,7 @@
     }
     .footer {
         padding-top: 50px;
-        max-width: 1006px;
-    }
-    .foote-container {
-        flex-wrap: nowrap;
+        max-width: 100%;
     }
     .left-footer {
         margin-right: 0px;
@@ -280,11 +247,10 @@
     .form-bootn {
         flex-wrap: wrap;
     }
-    .btn {
-        margin-right: 22px;
+    .btn-3 {
         padding: 18px 36px;
     }
-    .rigth-footer {
+    .right-footer {
         display: none;
     }
     .footer-title {
@@ -292,13 +258,6 @@
         margin-bottom: 25px;
         font-size: 48px;
         line-height: 59px;
-    }
-    .input-form {
-        width: 91%;
-    }
-    .input-form-2 {
-        margin-bottom: 29px;
-        height: 119px;
     }
     .link-insogram {
         display: none;
@@ -314,7 +273,7 @@
         margin-top: 40px;
     }
     .hero-content {
-        height: 470px;
+        min-height: 470px;
         border-radius: 24px;
         padding: 96px 42px;
     }
@@ -359,7 +318,7 @@
     .about-left {
         background: url(../img/about-768.jpg);
         background-repeat: no-repeat;
-        height: 650px;
+        min-height: 650px;
         margin-top: 12px;
         border-radius: 24px;
         margin-bottom: 32px;
@@ -369,9 +328,6 @@
     }
     .about-text-2 {
         max-width: 450px;
-    }
-    .adout-button {
-        margin-left: 45px;
     }
     .btn-2 {
         padding: 19px 38px;
@@ -389,8 +345,8 @@
         padding-left: 154px;
         padding-right: 16px;
         padding-bottom: 31px;
-        width: 496px;
-        height: 170px;
+        max-width: 496px;
+        min-height: 170px;
     }
     .about-h3 {
         display: block;
@@ -437,8 +393,7 @@
         padding-top: 267px;
     }
     .how-contect {
-        width: 667px;
-        height: 352px;
+        max-width: 667px;
         font-size: 16px;
         margin-bottom: 24px;
     }
@@ -478,8 +433,6 @@
         padding: 19px 38px;
     }
     .faq-title {
-        width: 472px;
-        height: 118px;
         line-height: 59px;
         font-size: 48px;
         margin-bottom: 30px;
@@ -492,11 +445,8 @@
         font-size: 20px;
         line-height: 32px;
     }
-    .faq__list {
-        height: 612px;
-    }
     .faq__btn {
-        width: 668px;
+        width: 100%;
     }
     .mob-768 {
         display: block;
@@ -526,40 +476,33 @@
     .container {
         padding: 0 15px;
     }
-    .header-container {
-        justify-content: space-between;
-    }
     .header {
         padding-top: 12px;
         padding-bottom: 13px;
         border-radius: 0px 0px 16px 16px;
     }
-    .heder-menu-line:nth-child(1) {
+    .header-menu-line:nth-child(1) {
         top: 0px;
     }
-    .heder-menu-line:nth-child(2) {
+    .header-menu-line:nth-child(2) {
         top: 50%;
     }
-    .heder-menu-line:nth-child(3) {
-        top: 88%;
+    .header-menu-line:nth-child(3) {
+        top: calc(100% - 3px);
     }
     .header-nav {
         width: 320px;
         border-radius: 0px 0px 16px 16px;
     }
-    .heder-menu-line {
+    .header-menu-line {
         width: 23px;
     }
     .header-nav .header-link {
         font-size: 16px;
     }
-    .header-logo-img {
-        margin-top: 5px;
-        margin-left: 62px;
-    }
     .header-logo {
         max-width: 110px;
-        margin-right: 125px;
+        margin-right: auto;
     }
     .header-search {
         padding: 0px;
@@ -568,14 +511,14 @@
     .search-form {
         width: 256px;
         right: 0px;
-        padding: 16px 32px;
+        padding: 16px 20px;
+        border-radius: 16px;
     }
     .header-search-text {
-        width: 179px;
-        font-size: 16px;
-        line-height: 20px;
-        margin-left: 35px;
-        margin-right: 2px;
+        max-width: 140px;
+        font-size: 14px;
+        line-height: 18px;
+        margin-right: 8px;
     }
     .header-search-img {
         margin-top: 8px;
@@ -597,10 +540,9 @@
         flex-direction: column;
         align-items: center;
         padding-bottom: 9px;
-        height: 308px;
+        min-height: 308px;
     }
     .swiper.hero-skrit {
-        height: 308px;
         border-radius: 16px;
     }
     .swiper-horizontal>.swiper-pagination-bullets,
@@ -614,7 +556,7 @@
         height: 10px;
     }
     .hero-content {
-        height: 308px;
+        min-height: 308px;
         border-radius: 16px;
         padding: 0px 27px;
     }
@@ -647,8 +589,6 @@
         padding-bottom: 0px;
     }
     .about-container {
-        width: 290px;
-        height: 1724px;
         margin-top: 60px;
     }
     .about-title {
@@ -666,7 +606,6 @@
         margin-top: 9px;
     }
     .about-left {
-        margin-top: 420px;
         padding-top: 209px;
         height: auto;
         background-size: 100% 200px;
@@ -684,7 +623,7 @@
         font-size: 14px;
         line-height: 28px;
         color: #333;
-        width: 264px;
+        max-width: 264px;
     }
     .btn-2 {
         padding: 11px 41px;
@@ -803,8 +742,7 @@
         font-size: 14px;
         line-height: 28px;
         letter-spacing: -0.05px;
-        width: 290px;
-        height: 728px;
+        max-width: 290px;
     }
     .btn-how {
         margin-right: 10px;
@@ -828,17 +766,12 @@
         padding-bottom: 1px;
     }
     .faq-title {
-        width: 236px;
         font-size: 24px;
         line-height: 29px;
-        margin-bottom: -44px;
-    }
-    .faq__list {
-        height: 628px;
-        margin-top: -61px;
+        margin-bottom: 24px;
     }
     .faq__btn {
-        width: 290px;
+        width: 100%;
     }
     .faq__btn__text {
         max-width: 84%;
@@ -863,7 +796,6 @@
     .footer {
         padding-top: 32px;
         padding-bottom: 28px;
-        max-width: 320px;
         margin-top: 59px;
     }
     .left-footer {
@@ -873,7 +805,7 @@
         width: 100%;
         margin-right: 0;
     }
-    .footer-logo svg {
+    .footer-logo img {
         margin-bottom: -16px;
         max-width: 131px;
         margin-top: -17px;
@@ -881,7 +813,7 @@
     .footer-icon {
         margin-left: 15px;
     }
-    .footer-link svg {
+    .footer-link img {
         width: 40px;
         height: 40px;
     }
@@ -901,7 +833,7 @@
     }
     .input-form {
         padding: 0 20px;
-        width: 88%;
+        width: 100%;
     }
     .input-form-2 {
         height: 150px;
@@ -913,7 +845,6 @@
         width: 100%;
     }
     .btn-3 {
-        margin-right: -7px;
         margin-bottom: 14px;
         padding: 12px 27px;
         font-weight: 700;
